@@ -5,7 +5,7 @@
 ## Miembros del equipo (en orden alfabético según apellido): escala de 1 al 10 con el esfuerzo hecho en el proyecto (10 mayor implicación, 1 menor implicación)
 
 | Miembro | Implicación M1 | Implicación M2 | Implicación M3 |
-| ------------- | ------------- |
+| ------------- | ------------- | - | - |
 | [Bermejo Soria, Carlos](https://github.com/nombredeusuariodegithub) | [1-10] | [1-10] | [1-10] |
 | [Gallardo Martos, Daniel](https://github.com/nombredeusuariodegithub) | [1-10] | [1-10] | [1-10] |
 | [Mateos Gómez, Fernando](https://github.com/Moffinguer) | [1-10] | [1-10] | [1-10] |

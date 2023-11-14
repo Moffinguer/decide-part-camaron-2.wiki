@@ -5,9 +5,9 @@
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Bermejo Soria, Carlos](https://github.com/carlos-bermejo) | HH | XX | YY | ZZ | II | Descripción breve 
-[Gallardo Martos, Daniel](https://github.com/dangalmar) | HH | XX | YY | ZZ | II | Mostrar la paridad en los resultados de una votación 
-[Mateos Gómez, Fernando](https://github.com/Moffinguer) | 01 | 04 | 00 | 00 | 00 | Mostrar el valor de los escaños aplicando la Ley de D'Hont 
-[Romero Flores, Adrián](https://github.com/adrrf) | HH | XX | YY | ZZ | II | Descripción breve 
+[Gallardo Martos, Daniel](https://github.com/dangalmar) | HH | XX | YY | ZZ | II | Descripción breve 
+[Mateos Gómez, Fernando](https://github.com/Moffinguer) | 01 | 03 | 00 | 00 | 00 | Mostrar el valor de los escaños aplicando la Ley de D'Hont 
+[Romero Flores, Adrián](https://github.com/adrrf) | 01 | 03 | 00 | 00 | 00 | Descripción breve 
 [Vilaplana de Trías, Francisco David](https://github.com/Francisco-David) | HH | XX | YY | ZZ | II | Descripción breve 
 [Zarzuela Reina, Carlos](https://github.com/carzarrei) | HH | XX | YY | ZZ | II | Descripción breve 
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 

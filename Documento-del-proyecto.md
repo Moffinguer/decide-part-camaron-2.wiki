@@ -13,12 +13,12 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 **TOTAL** | 360 | tXX | tYY | tZZ | tII | 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
-  * Horas: número de horas empleadas en el proyecto
-  * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
-  * LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros
-  * Test: solo contar los test realizados por el equipo nuevos
-  * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
-  * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
+  * Horas: número de horas empleadas en el proyecto.
+  * [Commits](https://github.com/Moffinguer/decide-part-camaron-2/graphs/contributors): solo contar los commits hechos por miembros del equipo, no lo commits previos.
+  * [LoC (líneas de código)](https://github.com/Moffinguer/decide-part-camaron-2/graphs/contributors): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros.
+  * Test: solo contar los test realizados por el equipo nuevos.
+  * [Issues](https://github.com/Moffinguer/decide-part-camaron-2/issues): solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo.
+  * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto.
 
 ## Integración con otros equipos
 Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración: 

@@ -34,20 +34,18 @@ Es importante que no haga un diario con todas las decisiones que tome, solo incl
 * Acuerdos tomados:
   * Intercambio de Incrementos y explicación decisión
 
-## ACTA 18/09/2023
+## ACTA 15/11/2023
 * Asistentes: TODOS
 * Acuerdos tomados:
-  * Elección de incrementos
-  * Creación de Acta Fundacional
+  * Formato de issues, incidencias
 
-## ACTA 18/09/2023
-* Asistentes: TODOS
+## ACTA 30/11/2023
+* Asistentes: FERNANDO + MARIO(Jefe del grupo camaron-3)
 * Acuerdos tomados:
-  * Elección de incrementos
-  * Creación de Acta Fundacional
+  * Estrategia de resolución de conflictos
+  * Avance de los incrementos por los 2 equipos
 
-## ACTA 18/09/2023
+## ACTA 17/12/2023
 * Asistentes: TODOS
 * Acuerdos tomados:
-  * Elección de incrementos
-  * Creación de Acta Fundacional
+  * Acuerdo para defensa y cierre

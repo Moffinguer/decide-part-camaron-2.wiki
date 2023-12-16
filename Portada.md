@@ -2,16 +2,16 @@
 * Grupo 3
 * Curso escolar: 2023/2024
 * Asignatura: Evolución y gestión de la configuración
-## Miembros del equipo (en orden alfabético según apellido): escala de 1 al 10 con el esfuerzo hecho en el proyecto (10 mayor implicación, 1 menor implicación)
+## Miembros del equipo
 
 | Miembro | Implicación M1 | Implicación M2 | Implicación M3 |
 | ------------- | ------------- | - | - |
-| [Bermejo Soria, Carlos](https://github.com/nombredeusuariodegithub) | 10 | [1-10] | [1-10] |
-| [Gallardo Martos, Daniel](https://github.com/nombredeusuariodegithub) | 10 | [1-10] | [1-10] |
-| [Mateos Gómez, Fernando](https://github.com/Moffinguer) | 10 | [1-10] | [1-10] |
-| [Romero Flores, Adrián](https://github.com/adrrf) | 10 | [1-10] | [1-10] |
-| [Vilaplana de Trías, Francisco David](https://github.com/Francisco-David) | 10 | [1-10] | [1-10] |
-| [Zarzuela Reina, Carlos](https://github.com/carzarrei) | 10 | [1-10] | [1-10] |
+| [Bermejo Soria, Carlos](https://github.com/nombredeusuariodegithub) | 10 | 8 | 9 |
+| [Gallardo Martos, Daniel](https://github.com/nombredeusuariodegithub) | 10 | 8 | 9 |
+| [Mateos Gómez, Fernando](https://github.com/Moffinguer) | 10 | 7 | 8 |
+| [Romero Flores, Adrián](https://github.com/adrrf) | 10 | 8 | 9 |
+| [Vilaplana de Trías, Francisco David](https://github.com/Francisco-David) | 10 | 6 | 9 |
+| [Zarzuela Reina, Carlos](https://github.com/carzarrei) | 10 | 8 | 9 |
 
 ## Enlaces de interés:
 * [repositorio de código](https://github.com/decide-part-camaron) 

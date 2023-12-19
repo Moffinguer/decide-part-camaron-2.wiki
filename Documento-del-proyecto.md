@@ -9,8 +9,8 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Mateos Gómez, Fernando](https://github.com/Moffinguer) | 60 | 72 | 4844 | 6 | 10 | Mostrar el valor de los escaños aplicando la Ley de D'Hont. Promedio mayor para asignar escaños. 
 [Romero Flores, Adrián](https://github.com/adrrf) | 60 | 34 | 1595 | 6 | 13 | Aplicar la técnica de postprocesado del cociente de Droop. Número de votos requeridos para obtener un escaño.
 [Vilaplana de Trías, Francisco David](https://github.com/Francisco-David) | 60 | 49 | 2212 | 6 | 15 | Panel en tiempo real de una votación 
-[Zarzuela Reina, Carlos](https://github.com/carzarrei) | 60 | 18 | 1802 | 5 | 7 | Historial de votos por usuario 
-**TOTAL** | 360 | 208 | 12813 | 37 | 60 | 
+[Zarzuela Reina, Carlos](https://github.com/carzarrei) | 60 | 18 | 1802 | 6 | 7 | Historial de votos por usuario 
+**TOTAL** | 360 | 208 | 12813 | 38 | 60 | 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
   * Horas: número de horas empleadas en el proyecto.

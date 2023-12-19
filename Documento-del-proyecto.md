@@ -5,7 +5,7 @@
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Bermejo Soria, Carlos](https://github.com/carlos-bermejo) | 60 | 23 | 529 | 7 | 7 | Creación y selección de backups de votaciones 
-[Gallardo Martos, Daniel](https://github.com/dangalmar) | 60 | 12 | 1831 | 7 | 8 | Aplicar la técnica de postprocesado de la Ley de Saint Lague. Asignación de escaños de forma proporcional
+[Gallardo Martos, Daniel](https://github.com/dangalmar) | 60 | 13 | 1831 | 7 | 8 | Aplicar la técnica de postprocesado de la Ley de Saint Lague. Asignación de escaños de forma proporcional
 [Mateos Gómez, Fernando](https://github.com/Moffinguer) | 60 | 72 | 4844 | 6 | 10 | Mostrar el valor de los escaños aplicando la Ley de D'Hont. Promedio mayor para asignar escaños. 
 [Romero Flores, Adrián](https://github.com/adrrf) | 60 | 34 | 1595 | 6 | 13 | Aplicar la técnica de postprocesado del cociente de Droop. Número de votos requeridos para obtener un escaño.
 [Vilaplana de Trías, Francisco David](https://github.com/Francisco-David) | 60 | 49 | 2212 | 6 | 15 | Panel en tiempo real de una votación 
